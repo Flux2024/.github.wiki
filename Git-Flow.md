@@ -33,3 +33,6 @@
 	•	main 브랜치에서 분기되어, 수정 완료 후 main과 develop 브랜치로 병합됩니다.
 	•	브랜치 명명 규칙: hotfix/버전번호
 	•	예시: hotfix/1.0.1
+
+
+![](https://devocean.sk.com/editorImg/2023/12/15/6c564810665399f6549ed2bffc7e763c7e39f5fab128a3442ddeb44ee6593c04)
