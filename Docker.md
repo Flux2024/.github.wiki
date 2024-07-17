@@ -185,5 +185,43 @@ docker service ls
 > Kubernetes는 컨테이너화된 애플리케이션의 배포, 확장 및 운영을 자동화하는 오픈소스 시스템입니다. <br>
 > Docker는 Kubernetes와 함께 사용할 수 있습니다.
 
+### Minikube 설치 및 시작
+> Minikube는 로컬 Kubernetes 클러스터를 시작할 수 있게 해주는 도구입니다.
 
+```bash
+minikube start
+```
 
+### Kubernetes 매니페스트 파일
+```yaml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: my-pod
+spec:
+  containers:
+  - name: my-container
+    image: nginx
+```
+
+### Kubernetes 명령어
++ kubectl apply -f pod.yaml: Pod 생성
++ kubectl get pods: Pod 목록 보기
+
+# 모니터링 및 로깅
+
++ Docker 로그 보기
+```bash
+docker logs [컨테이너 ID]
+```
+
++ 외부 모니터링 도구
+   + Prometheus, Grafana 등의 도구를 사용하여 컨테이너의 성능을 모니터링하고, 로그를 수집할 수 있습니다.
+
+# 지속적인 학습을 위한 참고 사이트
+
++ Docker 공식 문서 | [Docker Docs](https://docs.docker.com/)
++ Docker Labs: Docker 실습 환경 제공 | [Docker Labs](https://www.docker.com/play-with-docker/)
+
+---
++ 작성자 : 주순태
