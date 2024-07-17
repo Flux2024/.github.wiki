@@ -18,6 +18,8 @@
 <summary> View </summary>
 <ul>
 <li><a href="https://github.com/Flux2024/.github/wiki/Flow-Chart">Flow Chart</a></li>
+<li><a href="">Usecase Diagram</a></li>
+<li><a href="">Wireframe</a></li>
 </ul>
 </details>
 
