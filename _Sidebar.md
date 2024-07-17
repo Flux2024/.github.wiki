@@ -13,5 +13,6 @@
 <li><a href="https://github.com/Flux2024/.github/wiki/Git-Flow">Git Flow</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/DDD(Domain-Driven-Design)">DDD(Domain-Driven-Design)</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Usecase-Diagram">Usecase Diagram</a></li>
+<li><a href="https://github.com/Flux2024/.github/wiki/Wireframe">Wireframe</a></li>
 </ul>
 <br>
