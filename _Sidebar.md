@@ -10,7 +10,7 @@
 </ul>
 <h2>🚀 Project Policy</h2>
 <ul>
-<li><a href="">Policy Definition</a></li>
+<li><a href="https://github.com/Flux2024/.github/wiki/Policy-Definition">Policy Definition</a></li>
 </ul>
 <h2>🚀 Project Strategy</h2>
 <ul>
