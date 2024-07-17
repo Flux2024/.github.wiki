@@ -10,5 +10,5 @@
 </ul>
 <h2>Project Strategy</h2>
 <ul>
-<li></li>
+<li><a href="https://github.com/Flux2024/.github/wiki/Git-Flow">Git Flow</a></li>
 </ul>
