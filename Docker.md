@@ -82,26 +82,108 @@ docker rm <container_id>
 > Dockerfile 파일을 생성하고 다음과 같은 내용을 추가합니다.<br>
 
 ```Dockerfile
-# 베이스 이미지
-FROM ubuntu:latest
-
-# 작성자 정보
-LABEL maintainer="you@example.com"
-
-# 패키지 업데이트 및 설치
-RUN apt-get update && apt-get install -y \
-    python3 \
-    python3-pip
+# 베이스 이미지로 OpenJDK 사용
+FROM openjdk:8-jdk-alpine
 
 # 작업 디렉토리 설정
 WORKDIR /app
 
-# 필요한 파일 복사
-COPY . /app
+# JAR 파일을 컨테이너에 복사
+COPY build/libs/*.jar app.jar
 
-# 파이썬 종속성 설치
-RUN pip3 install -r requirements.txt
-
-# 컨테이너 시작 시 실행할 명령어
-CMD ["python3", "app.py"]
+# 애플리케이션 실행
+ENTRYPOINT ["java", "-jar", "app.jar"]
 ```
+
+# Gradle을 사용하여 JAR 파일 빌드
+```bash
+./gradlew build
+```
+
+# Docker 이미지 빌드
+```bash
+docker build -t my-java-app .
+```
+
+# Docker 컨테이너 실행
+```bash
+docker run -it --rm my-java-app
+```
+
+# Docker Compose
+> Docker Compose는 여러 컨테이너를 정의하고 한 번에 실행할 수 있게 해주는 도구입니다. <br>
+> Compose 파일은 docker-compose.yml이라는 이름의 YAML 파일로 정의됩니다.
+
+```yaml
+version: '3'
+services:
+  web:
+    image: nginx
+    ports:
+      - "80:80"
+  db:
+    image: mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: example
+```
+
++ Docker Compose 명령어
+   + docker-compose up: 모든 서비스 시작
+   + docker-compose down: 모든 서비스 중지 및 네트워크 제거
+
+# 네트워킹
+> Docker는 컨테이너 간의 통신을 위해 네트워크를 설정할 수 있습니다. <br>
+> 기본적으로 Docker는 브리지 네트워크를 사용합니다.
+
++ 사용자 정의 네트워크 생성
+```bash
+docker network create my-network
+```
+
++ 네트워크에 컨테이너 연결
+```bash
+docker run -d --name my-container --network my-network nginx
+```
+
+# 데이터 관리
+
+### 볼륨 사용
+> 볼륨은 컨테이너가 종료되더라도 데이터를 유지할 수 있게 합니다.
+
+```bash
+docker volume create my-volume
+docker run -d --name my-container -v my-volume:/data nginx
+```
+
+### 바인드 마운트 사용
+> 호스트 시스템의 디렉토리를 컨테이너에 마운트합니다.
+
+```bash
+docker run -d --name my-container -v /host/data:/data nginx
+```
+
+# Docker Swarm
+> Docker Swarm은 Docker 컨테이너의 클러스터링과 오케스트레이션을 위한 도구입니다. <br>
+> Swarm 모드는 여러 Docker 엔진을 하나의 클러스터로 결합하여 서비스로 관리할 수 있게 합니다.
+
++ Swarm 초기화
+```bash
+docker swarm init
+```
+
++ 서비스 생성
+```bash
+docker service create --name my-service -p 80:80 nginx
+```
+
++ 서비스 목록 보기
+```bash
+docker service ls
+```
+
+# Kubernetes
+> Kubernetes는 컨테이너화된 애플리케이션의 배포, 확장 및 운영을 자동화하는 오픈소스 시스템입니다. <br>
+> Docker는 Kubernetes와 함께 사용할 수 있습니다.
+
+
+
