@@ -3,7 +3,7 @@
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki">Home</a></li>
 </ul>
 
-<h2>🚀 Project Design</h2>
+<h2>🚀 Project Progress</h2>
 <details>
 <summary> View </summary>
 <ul>
