@@ -19,7 +19,7 @@
 <ul>
 <li><a href="https://github.com/Flux2024/.github/wiki/Flow-Chart">Flow Chart</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Usecase-Diagram">Usecase Diagram</a></li>
-<li><a href="">Wire frame</a></li>
+<li><a href="https://github.com/Flux2024/.github/wiki/Wire-frame">Wire frame</a></li>
 </ul>
 </details>
 
