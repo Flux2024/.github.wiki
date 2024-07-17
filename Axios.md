@@ -150,3 +150,59 @@ axios.get('https://api.example.com/data', {
 // 요청 취소
 source.cancel('Operation canceled by the user.');
 ```
+
+# 파일 업로드
+
+```javascript
+const axios = require('axios');
+const FormData = require('form-data');
+const fs = require('fs');
+
+const form = new FormData();
+form.append('file', fs.createReadStream('/path/to/file'));
+
+axios.post('https://api.example.com/upload', form, {
+    headers: {
+        ...form.getHeaders()
+    }
+})
+    .then(response => {
+        console.log(response.data);
+    })
+    .catch(error => {
+        console.error('Error uploading file:', error);
+    });
+```
+
+# 에러 처리
+
+```javascript
+const axios = require('axios');
+
+axios.get('https://api.example.com/data')
+    .then(response => {
+        console.log(response.data);
+    })
+    .catch(error => {
+        if (error.response) {
+            // 서버 응답이 2xx 범위를 벗어남
+            console.error('Response error:', error.response.data);
+        } else if (error.request) {
+            // 요청이 만들어졌지만 응답을 받지 못함
+            console.error('Request error:', error.request);
+        } else {
+            // 요청 설정 중 문제 발생
+            console.error('Error', error.message);
+        }
+    });
+```
+
+# 요약
+
+> Axios는 다양한 기능을 제공하는 강력한 HTTP 클라이언트 라이브러리입니다. <br>
+> 설정과 사용이 간편하며, 비동기 작업을 Promise와 async/await로 쉽게 처리할 수 있습니다. <br>
+> 공통 설정, 인터셉터, 요청 취소, 파일 업로드 등 다양한 기능을 통해 API와 상호 작용하는 작업을 효율적으로 수행할 수 있습니다. 
+
+---
+
++ 작성자 : 주순태
