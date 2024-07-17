@@ -21,6 +21,7 @@
 <li><a href="https://github.com/Flux2024/.github/wiki/Usecase-Diagram">Usecase Diagram</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Wire-frame">Wire frame</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Entity-Relationship-Diagram">ERD</a></li>
+<li><a href="">Information Architecture</a></li>
 </ul>
 </details>
 
