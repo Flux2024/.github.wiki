@@ -1,12 +1,11 @@
-<details>
-<summary>🚀 Home</summary>
+<h2>🚀 Home</h2>
 <ul>
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki">Home</a></li>
 </ul>
-</details>
 
+<h2>🚀 Project Design</h2>
 <details>
-<summary>🚀 Project Design</summary>
+<summary></summary>
 <ul>
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84-%E2%80%90-1%EC%9D%BC%EC%B0%A8">Day1</a></li>
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84-%E2%80%90-2%EC%9D%BC%EC%B0%A8">Day2</a></li>
@@ -14,15 +13,14 @@
 </ul>
 </details>
 
-<details>
-<summary>🚀 Project Policy</summary>
+<h2>🚀 Project Policy</h2>
 <ul>
   <li><a href="https://github.com/Flux2024/.github/wiki/Policy-Definition">Policy Definition</a></li>
 </ul>
-</details>
 
+<h2>🚀 Project Strategy</h2>
 <details>
-<summary>🚀 Project Strategy</summary>
+<summary></summary>
 <ul>
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Api">Api</a></li>
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Axios">Axios</a></li>
