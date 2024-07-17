@@ -23,6 +23,7 @@
 <li><a href="https://github.com/Flux2024/.github/wiki/Entity-Relationship-Diagram">ERD</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Information-Architecture">Information Architecture</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Menu-Tree">Menu Tree</a></li>
+<li><a href="">Table Specification</a></li>
 </ul>
 </details>
 
