@@ -11,9 +11,3 @@ FLUX의 백엔드는 강력하고 유연한 스프링 프레임워크(Spring Fra
 
 + Vue.js 프레임워크:
 프론트엔드는 Vue.js 프레임워크를 사용하여 동적이고 반응형 사용자 인터페이스를 구현하였습니다. Vue.js는 직관적이고 유연한 구조로 사용자 경험을 극대화하며, 재사용 가능한 컴포넌트를 통해 개발 효율성을 높입니다.
-
-# FLUX 개발 과정
-
-[프로젝트 미로](https://miro.com/welcomeonboard/c0JYOEVIejUwYVJ4VmdWOWlYejZITkVLV1hQN21Ea3czeElqNDhES3o2ODNHQXVFbE92dGRnSVowOThJd1RvaXwzNDU4NzY0NTkyOTkyNDczMDEyfDI=?share_link_id=406687532718)
-
-[프로젝트 와이어 프레임](https://www.figma.com/design/S13VWlt0WyyU9MjR1o5sg6/Untitled?node-id=0-1&t=WBZVfZM7WvX3GfVN-0)
