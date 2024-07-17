@@ -17,9 +17,10 @@
 <details>
 <summary> View </summary>
 <ul>
-<li><a href="">Flow Chart</a></li>
+<li><a href="https://github.com/Flux2024/.github/wiki/Flow-Chart">Flow Chart</a></li>
 </ul>
 </details>
+
 <h2>🚀 Project Policy</h2>
 <ul>
   <li><a href="https://github.com/Flux2024/.github/wiki/Policy-Definition">Policy Definition</a></li>
