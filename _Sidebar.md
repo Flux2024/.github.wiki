@@ -13,7 +13,7 @@
 </ul>
 </details>
 
-<h2>🚀 Project Progress</h2>
+<h2>🚀 Project Design</h2>
 <details>
 <summary> View </summary>
 <ul>
