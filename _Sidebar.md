@@ -1,3 +1,4 @@
+### Home
 + [Home](https://github.com/Flux2024/.github/wiki)
 ### Project Design
 + [Day1](https://github.com/Flux2024/.github/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84-%E2%80%90-1%EC%9D%BC%EC%B0%A8)
