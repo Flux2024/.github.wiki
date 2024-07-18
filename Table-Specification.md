@@ -1,1 +1,1 @@
-Table Specification
+[테이블정의서](https://docs.google.com/spreadsheets/d/1SfvHfTbm96V3e-9h7X_ZVq0Umvx7DWBCFDaecGmYG-I/edit?usp=sharing)
