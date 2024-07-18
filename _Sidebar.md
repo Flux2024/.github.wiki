@@ -17,7 +17,7 @@
 <details>
 <summary> View </summary>
 <ul>
-<li><a href="https://github.com/Flux2024/.github/wiki/Domain-Driven-Design">Domain Driven Design</a></li>
+<li><a href="https://github.com/Flux2024/.github/wiki/Domain-Driven-Design">DDD | 도메인 주도 설계</a></li>
 <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Entity-Relationship-Diagram">ERD | 엔터티 관계 다이어그램</a></li>
 <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Flow-Chart">Flow Chart | 흐름도</a></li>
 <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Information-Architecture">Information Architecture | 정보 아키텍처</a></li>
