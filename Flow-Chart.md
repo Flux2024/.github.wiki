@@ -1,18 +1,21 @@
-+ 회원가입 흐름도
+# 회원가입 흐름도
+
+<img width="554" alt="회원가입플로우" src="https://github.com/user-attachments/assets/02d6bb2f-97c4-4f65-a28c-872cfedc8fa7">
 <br>
-<img width="462" alt="스크린샷 2024-07-18 오전 11 55 13" src="https://github.com/user-attachments/assets/ef56eae0-4a38-4241-a95b-70382b1909f9">
+
+# 입찰 흐름도
+
+<img width="553" alt="입찰플로우" src="https://github.com/user-attachments/assets/4a502c92-82b1-44d4-8ad0-9c37d0570de3">
 <br>
-+ 입찰 흐름도
+
+# 상품등록 흐름도
+
+<img width="553" alt="상품등록플로우" src="https://github.com/user-attachments/assets/d1d07f45-0864-4c62-a322-0f15a2210045">
 <br>
-<img width="562" alt="스크린샷 2024-07-18 오전 11 57 44" src="https://github.com/user-attachments/assets/24d3db42-b234-430f-90b7-a21ee829631b">
-<br>
-+ 상품등록 흐름도
-<br>
-<img width="645" alt="스크린샷 2024-07-18 오전 11 58 23" src="https://github.com/user-attachments/assets/f3cb1651-2ab7-42f2-afe8-b42e55bbbe41">
-<br>
-+ 아티클등록 흐름도
-<br>
-<img width="307" alt="스크린샷 2024-07-18 오전 11 52 57" src="https://github.com/user-attachments/assets/ad20f7e7-5e69-4195-aba4-e21291bdd301">
+
+# 아티클등록 흐름도
+
+<img width="554" alt="아티클작성플로우" src="https://github.com/user-attachments/assets/655d4b20-adab-43f7-8a3f-2296037f4649">
 <br>
 
 
