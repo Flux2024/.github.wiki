@@ -6,3 +6,6 @@
 ![image](https://github.com/user-attachments/assets/2f11941b-9f1c-448d-9998-dfb5737ba42f)
 ![image](https://github.com/user-attachments/assets/6482df9a-fb60-440b-a9b1-93cd812a0ba7)
 
+---
+
++ 작성자 : 주순태
