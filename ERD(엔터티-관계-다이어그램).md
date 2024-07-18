@@ -100,3 +100,7 @@ N:M(실선) - N:M 식별 관계 (N:M은 비식별 관계가 있을 수 없다.)
 <img src = "https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2F9Ah4J%2FbtrgdF1AQgl%2FT4TXTchZvNK2mMskxBbVek%2Fimg.png">
 
 <출처 : [코딩이야기 by Fansor](https://fansor.tistory.com/18)>
+
+--- 
+
++ 작성자 : 강형석
