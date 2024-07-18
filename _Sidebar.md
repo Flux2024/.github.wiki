@@ -24,7 +24,7 @@
 <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Menu-Tree">Menu Tree | 메뉴 구조도</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Table-Specification">Table Specification | 테이블 정의서</a></li>
 <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Usecase-Diagram">Usecase Diagram | 유스케이스 다이어그램</a></li>
-<li><a href="https://github.com/Flux2024/.github/wiki/Wire-frame">Wireframe | 와이어프레임</a></li>
+<li>🚩<a href="https://github.com/Flux2024/.github/wiki/Wire-frame">Wireframe | 와이어프레임</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Policy-Definition">Policy Definition | 정책정의서</a></li>
 </ul>
 </details>
@@ -41,7 +41,7 @@
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Git-Flow">Git Flow</a></li>
   <li><a href="https://github.com/Flux2024/.github/wiki/JWT">JWT</a></li>
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/UsecaseDiagram">Usecase Diagram</a></li>
-  <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Wireframe">Wireframe</a></li>
+  <li><a href="https://github.com/Flux2024/.github/wiki/Wireframe">Wireframe</a></li>
 </ul>
 </details>
 <br>
