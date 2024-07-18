@@ -200,3 +200,168 @@
         </tr>
     </tbody>
 </table>
+
+
+
+<h2>수공예품 경매 사이트 권한 정책</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>정책코드</th>
+            <th>정책명</th>
+            <th>세부항목</th>
+            <th>사용자</th>
+            <th>보기</th>
+            <th>수정</th>
+            <th>삭제</th>
+            <th>사용</th>
+            <th>비고</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>FLUX-MEM-001</td>
+            <td>회원가입</td>
+            <td>회원 가입 하기</td>
+            <td>회원</td>
+            <td>O</td>
+            <td>X</td>
+            <td>X</td>
+            <td>O</td>
+            <td>비회원 보기, 사용 가능</td>
+        </tr>
+        <tr>
+            <td>FLUX-MEM-002</td>
+            <td>로그인</td>
+            <td>로그인 하기</td>
+            <td>회원</td>
+            <td>O</td>
+            <td>X</td>
+            <td>X</td>
+            <td>O</td>
+            <td>비회원은 사용 불가</td>
+        </tr>
+        <tr>
+            <td>FLUX-MEM-003</td>
+            <td>ID/PWD 찾기</td>
+            <td>등록된 ID/PWD 찾기</td>
+            <td>회원</td>
+            <td>O</td>
+            <td>X</td>
+            <td>X</td>
+            <td>O</td>
+            <td>비회원 보기, 사용 가능</td>
+        </tr>
+        <tr>
+            <td>FLUX-MEM-004</td>
+            <td>비밀번호 변경</td>
+            <td>회원 비밀번호 변경</td>
+            <td>회원</td>
+            <td>O</td>
+            <td>O</td>
+            <td>X</td>
+            <td>O</td>
+            <td>비회원 사용 불가</td>
+        </tr>
+        <tr>
+            <td>FLUX-ADM-001</td>
+            <td>계정 삭제</td>
+            <td>가입된 계정 삭제</td>
+            <td>관리자</td>
+            <td>O</td>
+            <td>X</td>
+            <td>O</td>
+            <td>O</td>
+            <td>회원은 사용 불가</td>
+        </tr>
+        <tr>
+            <td>FLUX-ADM-002</td>
+            <td>계정 조회</td>
+            <td>가입된 회원들의 계정 조회</td>
+            <td>관리자</td>
+            <td>O</td>
+            <td>O</td>
+            <td>X</td>
+            <td>O</td>
+            <td>회원은 사용 불가</td>
+        </tr>
+        <tr>
+            <td>FLUX-INFO-001</td>
+            <td>마이페이지</td>
+            <td>마이페이지 조회</td>
+            <td>회원</td>
+            <td>O</td>
+            <td>O</td>
+            <td>X</td>
+            <td>O</td>
+            <td>비회원 사용 불가</td>
+        </tr>
+        <tr>
+            <td>FLUX-SHOP-001</td>
+            <td>마켓</td>
+            <td>마켓 물품 조회</td>
+            <td>회원</td>
+            <td>O</td>
+            <td>O</td>
+            <td>X</td>
+            <td>O</td>
+            <td>비회원 보기 가능, 사용 불가</td>
+        </tr>
+        <tr>
+            <td>FLUX-AUCT-001</td>
+            <td>경매 참여</td>
+            <td>경매 참여</td>
+            <td>회원</td>
+            <td>O</td>
+            <td>O</td>
+            <td>X</td>
+            <td>O</td>
+            <td>비회원 사용 불가</td>
+        </tr>
+        <tr>
+            <td>FLUX-AUCT-002</td>
+            <td>경매 물품 등록</td>
+            <td>물품 등록</td>
+            <td>회원</td>
+            <td>O</td>
+            <td>O</td>
+            <td>X</td>
+            <td>O</td>
+            <td>비회원 사용 불가</td>
+        </tr>
+        <tr>
+            <td>FLUX-AUCT-003</td>
+            <td>경매 결과</td>
+            <td>낙찰 및 미낙찰</td>
+            <td>회원</td>
+            <td>O</td>
+            <td>O</td>
+            <td>X</td>
+            <td>O</td>
+            <td>비회원 사용 불가</td>
+        </tr>
+        <tr>
+            <td>FLUX-AUCT-004</td>
+            <td>사용자 신고</td>
+            <td>부정행위 신고</td>
+            <td>회원</td>
+            <td>O</td>
+            <td>X</td>
+            <td>X</td>
+            <td>O</td>
+            <td>비회원 사용 불가</td>
+        </tr>
+        <tr>
+            <td>FLUX-AUCT-005</td>
+            <td>사용자 제재</td>
+            <td>부정행위 제재</td>
+            <td>관리자</td>
+            <td>O</td>
+            <td>O</td>
+            <td>O</td>
+            <td>O</td>
+            <td>회원은 사용 불가</td>
+        </tr>
+    </tbody>
+</table>
