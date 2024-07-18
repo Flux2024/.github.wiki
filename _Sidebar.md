@@ -17,7 +17,7 @@
 <details>
 <summary> View </summary>
 <ul>
-<li><a href="https://github.com/Flux2024/.github/wiki/Entity-Relationship-Diagram">ERD | 엔터티 관계 다이어그램</a></li>
+<li>🚩<a href="https://github.com/Flux2024/.github/wiki/Entity-Relationship-Diagram">ERD | 엔터티 관계 다이어그램</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Flow-Chart">Flow Chart | 흐름도</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Information-Architecture">Information Architecture | 정보 아키텍처</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Menu-Tree">Menu Tree | 메뉴 구조도</a></li>
