@@ -21,7 +21,7 @@
 <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Entity-Relationship-Diagram">ERD | 엔터티 관계 다이어그램</a></li>
 <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Flow-Chart">Flow Chart | 흐름도</a></li>
 <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Information-Architecture">Information Architecture | 정보 아키텍처</a></li>
-<li><a href="https://github.com/Flux2024/.github/wiki/Menu-Tree">Menu Tree | 메뉴 구조도</a></li>
+<li>🚩<a href="https://github.com/Flux2024/.github/wiki/Menu-Tree">Menu Tree | 메뉴 구조도</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Table-Specification">Table Specification | 테이블 정의서</a></li>
 <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Usecase-Diagram">Usecase Diagram | 유스케이스 다이어그램</a></li>
 <li><a href="https://github.com/Flux2024/.github/wiki/Wire-frame">Wireframe | 와이어프레임</a></li>
