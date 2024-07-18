@@ -35,11 +35,40 @@
 ### 3. 서명(Signature)
 서명은 헤더, 페이로드, 비밀 키를 사용하여 생성됩니다. 서명은 토큰의 무결성을 확인하고 신뢰성을 보장합니다.
 
-```python
-HMACSHA256(
-  base64UrlEncode(header) + "." +
-  base64UrlEncode(payload),
-  secret)
+```java
+import java.util.Base64;
+import javax.crypto.Mac;
+import javax.crypto.spec.SecretKeySpec;
+
+public class JwtSignatureExample {
+    public static void main(String[] args) throws Exception {
+        // 헤더와 페이로드
+        String header = "{\"alg\":\"HS256\",\"typ\":\"JWT\"}";
+        String payload = "{\"sub\":\"1234567890\",\"name\":\"John Doe\",\"iat\":1516239022}";
+
+        // Base64 URL 인코딩
+        String encodedHeader = Base64.getUrlEncoder().withoutPadding().encodeToString(header.getBytes());
+        String encodedPayload = Base64.getUrlEncoder().withoutPadding().encodeToString(payload.getBytes());
+
+        // 인코딩된 헤더와 페이로드 결합
+        String signatureBase = encodedHeader + "." + encodedPayload;
+
+        // 비밀 키
+        String secret = "your-256-bit-secret";
+
+        // HMAC SHA-256 알고리즘을 사용하여 서명 생성
+        Mac sha256Hmac = Mac.getInstance("HmacSHA256");
+        SecretKeySpec secretKey = new SecretKeySpec(secret.getBytes(), "HmacSHA256");
+        sha256Hmac.init(secretKey);
+        
+        byte[] signedBytes = sha256Hmac.doFinal(signatureBase.getBytes());
+        String signature = Base64.getUrlEncoder().withoutPadding().encodeToString(signedBytes);
+
+        // 최종 JWT 토큰
+        String jwtToken = signatureBase + "." + signature;
+        System.out.println("JWT Token: " + jwtToken);
+    }
+}
 ```
 
 # JWT의 사용 예시
