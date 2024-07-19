@@ -4,19 +4,15 @@
 </ul>
 
 <h2>🚀 Project Progress</h2>
-<details>
-<summary> View </summary>
 <ul>
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84-%E2%80%90-1%EC%9D%BC%EC%B0%A8">Day1</a></li>
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84-%E2%80%90-2%EC%9D%BC%EC%B0%A8">Day2</a></li>
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84-%E2%80%90-3%EC%9D%BC%EC%B0%A8">Day3</a></li>
   <li><a href="https://github.com/Flux2024/.github/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84-%E2%80%90-3%EC%9D%BC%EC%B0%A8">Day4</a></li>
+  <li><a href="">Day5</a></li>
 </ul>
-</details>
 
 <h2>🚀 Project Design</h2>
-<details>
-<summary> View </summary>
 <ul>
 <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Domain-Driven-Design">DDD | 도메인 주도 설계</a></li>
 <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Entity-Relationship-Diagram">ERD | 엔터티 관계 다이어그램</a></li>
@@ -30,11 +26,8 @@
 <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Usecase-Diagram">Usecase Diagram | 유스케이스 다이어그램</a></li>
 <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Wire-frame">Wireframe | 와이어프레임</a></li>
 </ul>
-</details>
 
 <h2>🚀 Project Strategy</h2>
-<details>
-<summary> View </summary>
 <ul>
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Api">Api</a></li>
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Axios">Axios</a></li>
@@ -46,5 +39,4 @@
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/UsecaseDiagram">Usecase Diagram</a></li>
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Wireframe">Wireframe</a></li>
 </ul>
-</details>
 <br>
