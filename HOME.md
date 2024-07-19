@@ -16,6 +16,6 @@ FLUX의 백엔드는 강력하고 유연한 스프링 프레임워크(Spring Fra
 
 👉 [프로젝트 미로](https://miro.com/welcomeonboard/c0JYOEVIejUwYVJ4VmdWOWlYejZITkVLV1hQN21Ea3czeElqNDhES3o2ODNHQXVFbE92dGRnSVowOThJd1RvaXwzNDU4NzY0NTkyOTkyNDczMDEyfDI=?share_link_id=406687532718)
 
-👉 [프로젝트 와이어 프레임](https://www.figma.com/design/S13VWlt0WyyU9MjR1o5sg6/Untitled?node-id=0-1&t=WBZVfZM7WvX3GfVN-0)
+👉 [프로젝트 피그마](https://www.figma.com/design/S13VWlt0WyyU9MjR1o5sg6/FLUX?node-id=0-1&t=qg4snUP77z8Rqdru-1)
 
 <br>
