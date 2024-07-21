@@ -37,6 +37,7 @@
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Git-Flow">Git Flow</a></li>
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/JWT">JWT</a></li>
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/UsecaseDiagram">Usecase Diagram</a></li>
+  <li><a href="">Vue.js</a></li>
   <li>🚩<a href="https://github.com/Flux2024/.github/wiki/Wireframe">Wireframe</a></li>
 </ul>
 <br>
