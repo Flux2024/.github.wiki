@@ -1,1 +1,1 @@
-ui design
+https://www.figma.com/design/eEdSZ0U5tDDjwR2OvVlLxp/FLUX-Page-Detail?node-id=0-1&t=t7F9Q7o8V7200xLE-1
